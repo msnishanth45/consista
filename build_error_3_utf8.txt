@@ -1,0 +1,58 @@
+﻿Running Gradle task 'assembleRelease'...                        
+flutter : lib/services/back
+up_service.dart:83:20: 
+Error: Method not found: 
+'ListToCsvConverter'.
+At line:1 char:1
++ flutter build apk > 
+build_error_3.txt 2>&1 ; 
+Get-Content build_error_ 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (lib  
+  /services/ba...oCsvCon   
+ verter'.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+      String csv = ListToCs
+vConverter().convert(rows);
+                   
+^^^^^^^^^^^^^^^^^^
+Target 
+kernel_snapshot_program 
+failed: Exception
+
+
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+Execution failed for task '
+:app:compileFlutterBuildRel
+ease'.
+> Process 'command 'C:\flut
+ter\bin\flutter.bat'' 
+finished with non-zero 
+exit value 1
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get more 
+log output.
+> Run with --scan to get 
+full insights.
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 17s
+Running Gradle task 'assembleRelease'...                           18.2s
+Gradle task 
+assembleRelease failed 
+with exit code 1

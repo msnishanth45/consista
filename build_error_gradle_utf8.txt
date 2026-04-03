@@ -1,0 +1,1995 @@
+﻿[ +128 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] executing: [C:\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[  +66 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2026-03-25 19:12:33 +0530
+[  +14 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +48 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[   +5 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +79 ms] Skipping pub get: version match.
+[ +144 ms] Found plugin shared_preferences at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.5\
+[   +5 ms] Found plugin shared_preferences_windows at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +7 ms] Found plugin path_provider_windows at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +8 ms] Found plugin shared_preferences_web at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +4 ms] Found plugin shared_preferences_linux at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +3 ms] Found plugin path_provider_linux at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +4 ms] Found plugin shared_preferences_foundation at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +3 ms] Found plugin shared_preferences_android at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.23\
+[   +3 ms] Found plugin path_provider at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +2 ms] Found plugin path_provider_foundation at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[  +12 ms] Found plugin path_provider_android at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.23\
+[   +3 ms] Found plugin package_info_plus at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\package_info_plus-9.0.1\
+[  +24 ms] Found plugin flutter_local_notifications at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-17.2.4\
+[   +3 ms] Found plugin flutter_local_notifications_linux at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_linux-4.0.1\
+[   +9 ms] Found plugin file_picker at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-8.3.7\
+[   +2 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.34\
+[  +99 ms] Found plugin shared_preferences at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.5\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +3 ms] Found plugin path_provider_windows at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +3 ms] Found plugin shared_preferences_web at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +1 ms] Found plugin shared_preferences_linux at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +1 ms] Found plugin shared_preferences_foundation at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +1 ms] Found plugin shared_preferences_android at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.23\
+[   +1 ms] Found plugin path_provider at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider-2.1.5\
+[   +1 ms] Found plugin path_provider_foundation at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_foundation-2.6.0\
+[   +3 ms] Found plugin path_provider_android at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.23\
+[   +1 ms] Found plugin package_info_plus at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\package_info_plus-9.0.1\
+[   +8 ms] Found plugin flutter_local_notifications at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-17.2.4\
+[   +1 ms] Found plugin flutter_local_notifications_linux at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications_linux-4.0.1\
+[   +5 ms] Found plugin file_picker at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-8.3.7\
+[   +1 ms] Found plugin flutter_plugin_android_lifecycle at C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.34\
+[   +7 ms] Generating D:\My Projects\ConsistencyMobile\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[  +10 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[  +66 ms] Top-level Gradle build file not found, skipping migration of task "clean".
+[   +1 ms] Android Studio version could not be detected, skipping Gradle-Java version compatibility check.
+[  +16 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[   +4 ms] Using gradle from D:\My Projects\ConsistencyMobile\android\gradlew.bat.
+[  +10 ms] LocalFile: 'D:\My Projects\ConsistencyMobile\android\build.gradle.kts' doesn't provide an AGP version. Checking settings.
+[   +2 ms] LocalFile: 'D:\My Projects\ConsistencyMobile\android\settings.gradle.kts' provides AGP version: 8.11.1
+[   +6 ms] Running Gradle task 'assembleRelease'...
+[   +1 ms] executing: [D:\My Projects\ConsistencyMobile\android/] D:\My Projects\ConsistencyMobile\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-arm,android-arm64,android-x64 -Ptarget=lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049MmM5ZWIyMDczOQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MDUyZjMxZDExNQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4z -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=true assembleRelease
+[ +779 ms] Initialized native services in: C:\Users\Admin\.gradle\native
+[   +1 ms] Initialized jansi services in: C:\Users\Admin\.gradle\native
+[ +430 ms] Found daemon DaemonInfo{pid=11400, address=[ea0f1906-c1d1-4cee-bcb1-b5213a98e9fc port:54511, addresses:[/127.0.0.1]], state=Idle, lastBusy=1774511720038, context=DefaultDaemonContext[uid=eaa35309-2a0d-4038-899d-71a42489dd09,javaHome=C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot,javaVersion=25,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=11400,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] JVM is incompatible.
+[   +1 ms] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=windows-1252, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[   +1 ms] Actual: DefaultDaemonContext[uid=eaa35309-2a0d-4038-899d-71a42489dd09,javaHome=C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot,javaVersion=25,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=11400,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+[        ]   Looking for a different daemon...
+[        ] Found daemon DaemonInfo{pid=7244, address=[0ffff5db-d565-41af-9a38-a17676681144 port:61798, addresses:[/127.0.0.1]], state=Idle, lastBusy=1775194168454, context=DefaultDaemonContext[uid=f469b026-d718-4c5f-ace2-b2f1264a1622,javaHome=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=7244,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] At least one daemon option is different.
+[        ] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=windows-1252, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[        ] Actual: DefaultDaemonContext[uid=f469b026-d718-4c5f-ace2-b2f1264a1622,javaHome=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=7244,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+[        ]   Looking for a different daemon...
+[   +1 ms] Found daemon DaemonInfo{pid=9912, address=[ac14405f-adec-4890-a136-a416992fd07d port:56493, addresses:[/127.0.0.1]], state=Idle, lastBusy=1775194037093, context=DefaultDaemonContext[uid=2e5981ed-2833-4697-aed9-75bc5cca2d4f,javaHome=C:\Users\Admin\.antigravity\extensions\redhat.java-1.53.0-win32-x64\jre\21.0.10-win32-x86_64,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=9912,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] JVM is incompatible.
+[        ] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Eclipse Adoptium\jdk-17.0.18.8-hotspot (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=windows-1252, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[        ] Actual: DefaultDaemonContext[uid=2e5981ed-2833-4697-aed9-75bc5cca2d4f,javaHome=C:\Users\Admin\.antigravity\extensions\redhat.java-1.53.0-win32-x64\jre\21.0.10-win32-x86_64,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Admin\.gradle\daemon,pid=9912,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+[        ]   Looking for a different daemon...
+[  +82 ms] The client will now receive all logging from the daemon (pid: 23236). The daemon log file: C:\Users\Admin\.gradle\daemon\8.14\daemon-23236.out.log
+[        ] Starting 8th build in daemon [uptime: 32 mins 14.173 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 8 GiB, non-heap usage: 3% of 4 GiB]
+[        ] Using 8 worker leases.
+[   +1 ms] Now considering [D:\My Projects\ConsistencyMobile\android, C:\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+[        ] Watching the file system is configured to be enabled if available
+[        ] File system watching is active
+[        ] Starting Build
+[ +103 ms] Now considering [C:\flutter\packages\flutter_tools\gradle, D:\My Projects\ConsistencyMobile\android] as hierarchies to watch
+[ +205 ms] > Configure project :gradle
+[        ] Evaluating project ':gradle' using build file 'C:\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+[        ] Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+[        ] Resolved plugin [id: 'org.gradle.groovy']
+[        ] Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.2.0']
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+[        ] Using Kotlin Gradle Plugin gradle85 variant
+[        ] kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+[        ] kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+[        ] file or directory 'C:\flutter\packages\flutter_tools\gradle\src\main\java', not found
+[        ] Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+[        ] Resolved plugin [id: 'com.android.application', version: '8.11.1', apply: false]
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.2.20', apply: false]
+[        ] Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+[        ] :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 7,5,main]) started.
+[        ] > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :gradle:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+[        ] :gradle:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+[  +85 ms] > Task :gradle:compileKotlin UP-TO-DATE
+[        ] Caching disabled for task ':gradle:compileKotlin' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':gradle:compileKotlin' as it is up-to-date.
+[        ] Resolve mutations for :gradle:compileJava (Thread[included builds,5,main]) started.
+[        ] :gradle:compileJava (Thread[included builds,5,main]) started.
+[        ] > Task :gradle:compileJava NO-SOURCE
+[        ] Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:compileGroovy (Thread[Execution worker Thread 7,5,main]) started.
+[        ] :gradle:compileGroovy (Thread[Execution worker Thread 7,5,main]) started.
+[        ] > Task :gradle:compileGroovy NO-SOURCE
+[        ] Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:pluginDescriptors (Thread[Execution worker Thread 7,5,main]) started.
+[        ] :gradle:pluginDescriptors (Thread[Execution worker Thread 7,5,main]) started.
+[        ] > Task :gradle:pluginDescriptors UP-TO-DATE
+[        ] Caching disabled for task ':gradle:pluginDescriptors' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+[        ] Resolve mutations for :gradle:processResources (Thread[Execution worker Thread 7,5,main]) started.
+[        ] :gradle:processResources (Thread[Execution worker Thread 7,5,main]) started.
+[        ] > Task :gradle:processResources UP-TO-DATE
+[        ] Caching disabled for task ':gradle:processResources' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:processResources' as it is up-to-date.
+[        ] Resolve mutations for :gradle:classes (Thread[Execution worker Thread 7,5,main]) started.
+[        ] :gradle:classes (Thread[Execution worker Thread 7,5,main]) started.
+[        ] > Task :gradle:classes UP-TO-DATE
+[        ] Skipping task ':gradle:classes' as it has no actions.
+[        ] Resolve mutations for :gradle:jar (Thread[Execution worker Thread 7,5,main]) started.
+[  +86 ms] :gradle:jar (Thread[Execution worker Thread 7,5,main]) started.
+[        ] > Task :gradle:jar UP-TO-DATE
+[        ] Caching disabled for task ':gradle:jar' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:jar' as it is up-to-date.
+[ +200 ms] Settings evaluated using settings file 'D:\My Projects\ConsistencyMobile\android\settings.gradle.kts'.
+[        ] Projects loaded. Root project using build file 'D:\My Projects\ConsistencyMobile\android\build.gradle.kts'.
+[        ] Included projects: [root project 'android', project ':app', project ':file_picker', project ':flutter_local_notifications', project ':flutter_plugin_android_lifecycle', project ':package_info_plus', project ':path_provider_android', project ':shared_preferences_android']
+[ +297 ms] > Configure project :app
+[   +1 ms] Evaluating project ':app' using build file 'D:\My Projects\ConsistencyMobile\android\app\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.application']
+[        ] Resolved plugin [id: 'kotlin-android']
+[        ] Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+[        ] Using default execution profile
+[        ] Build 358af285-395d-4d2f-86c0-303991eca6cc is started
+[        ] Using Kotlin Gradle Plugin gradle813 variant
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[   +1 ms] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is D:\Android
+[        ] > Configure project :
+[        ] Evaluating root project 'android' using build file 'D:\My Projects\ConsistencyMobile\android\build.gradle.kts'.
+[  +61 ms] > Configure project :file_picker
+[        ] Evaluating project ':file_picker' using build file 'C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-8.3.7\android\build.gradle'.
+[        ] Using default execution profile
+[ +109 ms] > Configure project :flutter_local_notifications
+[        ] Evaluating project ':flutter_local_notifications' using build file 'C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-17.2.4\android\build.gradle'.
+[        ] Using default execution profile
+[  +91 ms] > Configure project :flutter_plugin_android_lifecycle
+[        ] Evaluating project ':flutter_plugin_android_lifecycle' using build file 'C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.34\android\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.library']
+[        ] Using default execution profile
+[ +108 ms] > Configure project :package_info_plus
+[        ] Evaluating project ':package_info_plus' using build file 'C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\package_info_plus-9.0.1\android\build.gradle'.
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle813 variant
+[  +91 ms] > Configure project :path_provider_android
+[        ] Evaluating project ':path_provider_android' using build file 'C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.23\android\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.library']
+[        ] Using default execution profile
+[ +108 ms] > Configure project :shared_preferences_android
+[        ] Evaluating project ':shared_preferences_android' using build file 'C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.23\android\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.library']
+[        ] Resolved plugin [id: 'kotlin-android']
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle813 variant
+[        ] All projects evaluated.
+[        ] Task name matched 'assembleRelease'
+[        ] Selected primary task 'assembleRelease' from project :
+[ +295 ms] Tasks to be executed: [task ':app:ReleaseMinSdkCheck', task ':app:compileFlutterBuildRelease', task ':app:packJniLibsflutterBuildRelease', task ':app:preBuild', task ':app:preReleaseBuild', task ':app:configureCMakeRelease[arm64-v8a]', task ':app:buildCMakeRelease[arm64-v8a]', task ':app:configureCMakeRelease[armeabi-v7a]', task ':app:buildCMakeRelease[armeabi-v7a]', task ':app:configureCMakeRelease[x86_64]', task ':app:buildCMakeRelease[x86_64]', task ':app:mergeReleaseJniLibFolders', task ':file_picker:preBuild', task ':file_picker:preReleaseBuild', task ':file_picker:mergeReleaseJniLibFolders', task ':file_picker:mergeReleaseNativeLibs', task ':file_picker:copyReleaseJniLibsProjectOnly', task ':flutter_local_notifications:preBuild', task ':flutter_local_notifications:preReleaseBuild', task ':flutter_local_notifications:mergeReleaseJniLibFolders', task ':flutter_local_notifications:mergeReleaseNativeLibs', task ':flutter_local_notifications:copyReleaseJniLibsProjectOnly', task ':flutter_plugin_android_lifecycle:preBuild', task ':flutter_plugin_android_lifecycle:preReleaseBuild', task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders', task ':flutter_plugin_android_lifecycle:mergeReleaseNativeLibs', task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly', task ':package_info_plus:preBuild', task ':package_info_plus:preReleaseBuild', task ':package_info_plus:mergeReleaseJniLibFolders', task ':package_info_plus:mergeReleaseNativeLibs', task ':package_info_plus:copyReleaseJniLibsProjectOnly', task ':path_provider_android:preBuild', task ':path_provider_android:preReleaseBuild', task ':path_provider_android:mergeReleaseJniLibFolders', task ':path_provider_android:mergeReleaseNativeLibs', task ':path_provider_android:copyReleaseJniLibsProjectOnly', task ':shared_preferences_android:preBuild', task ':shared_preferences_android:preReleaseBuild', task ':shared_preferences_android:mergeReleaseJniLibFolders', task ':shared_preferences_android:mergeReleaseNativeLibs', task ':shared_preferences_android:copyReleaseJniLibsProjectOnly', task ':app:mergeReleaseNativeLibs', task ':app:stripReleaseDebugSymbols', task ':app:extractReleaseNativeSymbolTables', task ':app:mergeReleaseNativeDebugMetadata', task ':file_picker:prepareReleaseArtProfile', task ':flutter_local_notifications:prepareReleaseArtProfile', task ':flutter_plugin_android_lifecycle:prepareReleaseArtProfile', task ':package_info_plus:prepareReleaseArtProfile', task ':path_provider_android:prepareReleaseArtProfile', task ':shared_preferences_android:prepareReleaseArtProfile', task ':app:mergeReleaseArtProfile', task ':app:expandReleaseL8ArtProfileWildcards', task ':file_picker:generateReleaseResValues', task ':file_picker:generateReleaseResources', task ':file_picker:packageReleaseResources', task ':file_picker:parseReleaseLocalResources', task ':file_picker:generateReleaseRFile', task ':file_picker:javaPreCompileRelease', task ':flutter_plugin_android_lifecycle:generateReleaseResValues', task ':flutter_plugin_android_lifecycle:generateReleaseResources', task ':flutter_plugin_android_lifecycle:packageReleaseResources', task ':flutter_plugin_android_lifecycle:parseReleaseLocalResources', task ':flutter_plugin_android_lifecycle:generateReleaseRFile', task ':flutter_plugin_android_lifecycle:javaPreCompileRelease', task ':flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac', task ':flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease', task ':file_picker:compileReleaseJavaWithJavac', task ':file_picker:mergeReleaseGeneratedProguardFiles', task ':file_picker:exportReleaseConsumerProguardFiles', task ':flutter_local_notifications:generateReleaseResValues', task ':flutter_local_notifications:generateReleaseResources', task ':flutter_local_notifications:packageReleaseResources', task ':flutter_local_notifications:parseReleaseLocalResources', task ':flutter_local_notifications:generateReleaseRFile', task ':flutter_local_notifications:javaPreCompileRelease', task ':flutter_local_notifications:compileReleaseJavaWithJavac', task ':flutter_local_notifications:mergeReleaseGeneratedProguardFiles', task ':flutter_local_notifications:exportReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles', task ':flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles', task ':package_info_plus:checkKotlinGradlePluginConfigurationErrors', task ':package_info_plus:generateReleaseResValues', task ':package_info_plus:generateReleaseResources', task ':package_info_plus:packageReleaseResources', task ':package_info_plus:parseReleaseLocalResources', task ':package_info_plus:generateReleaseRFile', task ':package_info_plus:compileReleaseKotlin', task ':package_info_plus:javaPreCompileRelease', task ':package_info_plus:compileReleaseJavaWithJavac', task ':package_info_plus:mergeReleaseGeneratedProguardFiles', task ':package_info_plus:exportReleaseConsumerProguardFiles', task ':path_provider_android:generateReleaseResValues', task ':path_provider_android:generateReleaseResources', task ':path_provider_android:packageReleaseResources', task ':path_provider_android:parseReleaseLocalResources', task ':path_provider_android:generateReleaseRFile', task ':path_provider_android:javaPreCompileRelease', task ':path_provider_android:compileReleaseJavaWithJavac', task ':path_provider_android:mergeReleaseGeneratedProguardFiles', task ':path_provider_android:exportReleaseConsumerProguardFiles', task ':shared_preferences_android:checkKotlinGradlePluginConfigurationErrors', task ':shared_preferences_android:generateReleaseResValues', task ':shared_preferences_android:generateReleaseResources', task ':shared_preferences_android:packageReleaseResources', task ':shared_preferences_android:parseReleaseLocalResources', task ':shared_preferences_android:generateReleaseRFile', task ':shared_preferences_android:compileReleaseKotlin', task ':shared_preferences_android:javaPreCompileRelease', task ':shared_preferences_android:compileReleaseJavaWithJavac', task ':shared_preferences_android:mergeReleaseGeneratedProguardFiles', task ':shared_preferences_android:exportReleaseConsumerProguardFiles', task ':app:buildKotlinToolingMetadata', task ':app:checkReleaseDuplicateClasses', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':file_picker:writeReleaseAarMetadata', task ':flutter_local_notifications:writeReleaseAarMetadata', task ':flutter_plugin_android_lifecycle:writeReleaseAarMetadata', task ':package_info_plus:writeReleaseAarMetadata', task ':path_provider_android:writeReleaseAarMetadata', task ':shared_preferences_android:writeReleaseAarMetadata', task ':app:checkReleaseAarMetadata', task ':app:cleanMergeReleaseAssets', task ':app:mergeReleaseShaders', task ':app:compileReleaseShaders', task ':app:generateReleaseAssets', task ':file_picker:mergeReleaseShaders', task ':file_picker:compileReleaseShaders', task ':file_picker:generateReleaseAssets', task ':file_picker:mergeReleaseAssets', task ':flutter_local_notifications:mergeReleaseShaders', task ':flutter_local_notifications:compileReleaseShaders', task ':flutter_local_notifications:generateReleaseAssets', task ':flutter_local_notifications:mergeReleaseAssets', task ':flutter_plugin_android_lifecycle:mergeReleaseShaders', task ':flutter_plugin_android_lifecycle:compileReleaseShaders', task ':flutter_plugin_android_lifecycle:generateReleaseAssets', task ':flutter_plugin_android_lifecycle:mergeReleaseAssets', task ':package_info_plus:mergeReleaseShaders', task ':package_info_plus:compileReleaseShaders', task ':package_info_plus:generateReleaseAssets', task ':package_info_plus:mergeReleaseAssets', task ':path_provider_android:mergeReleaseShaders', task ':path_provider_android:compileReleaseShaders', task ':path_provider_android:generateReleaseAssets', task ':path_provider_android:mergeReleaseAssets', task ':shared_preferences_android:mergeReleaseShaders', task ':shared_preferences_android:compileReleaseShaders', task ':shared_preferences_android:generateReleaseAssets', task ':shared_preferences_android:mergeReleaseAssets', task ':app:mergeReleaseAssets', task ':app:copyFlutterAssetsRelease', task ':app:generateReleaseResValues', task ':app:mapReleaseSourceSetPaths', task ':app:generateReleaseResources', task ':app:mergeReleaseResources', task ':app:packageReleaseResources', task ':app:parseReleaseLocalResources', task ':app:createReleaseCompatibleScreenManifests', task ':app:extractDeepLinksRelease', task ':file_picker:extractDeepLinksRelease', task ':file_picker:processReleaseManifest', task ':flutter_local_notifications:extractDeepLinksRelease', task ':flutter_local_notifications:processReleaseManifest', task ':flutter_plugin_android_lifecycle:extractDeepLinksRelease', task ':flutter_plugin_android_lifecycle:processReleaseManifest', task ':package_info_plus:extractDeepLinksRelease', task ':package_info_plus:processReleaseManifest', task ':path_provider_android:extractDeepLinksRelease', task ':path_provider_android:processReleaseManifest', task ':shared_preferences_android:extractDeepLinksRelease', task ':shared_preferences_android:processReleaseManifest', task ':app:processReleaseMainManifest', task ':app:processReleaseManifest', task ':app:processReleaseManifestForPackage', task ':app:processReleaseResources', task ':file_picker:bundleLibCompileToJarRelease', task ':flutter_local_notifications:bundleLibCompileToJarRelease', task ':package_info_plus:bundleLibCompileToJarRelease', task ':path_provider_android:bundleLibCompileToJarRelease', task ':shared_preferences_android:bundleLibCompileToJarRelease', task ':app:compileReleaseKotlin', task ':app:javaPreCompileRelease', task ':app:compileReleaseJavaWithJavac', task ':file_picker:bundleLibRuntimeToJarRelease', task ':flutter_local_notifications:bundleLibRuntimeToJarRelease', task ':flutter_plugin_android_lifecycle:bundleLibRuntimeToJarRelease', task ':package_info_plus:bundleLibRuntimeToJarRelease', task ':path_provider_android:bundleLibRuntimeToJarRelease', task ':shared_preferences_android:bundleLibRuntimeToJarRelease', task ':app:expandReleaseArtProfileWildcards', task ':app:extractProguardFiles', task ':app:mergeReleaseGeneratedProguardFiles', task ':app:processReleaseJavaRes', task ':file_picker:processReleaseJavaRes', task ':flutter_local_notifications:processReleaseJavaRes', task ':flutter_plugin_android_lifecycle:processReleaseJavaRes', task ':package_info_plus:processReleaseJavaRes', task ':path_provider_android:processReleaseJavaRes', task ':shared_preferences_android:processReleaseJavaRes', task ':app:mergeReleaseJavaResource', task ':app:mergeReleaseStartupProfile', task ':app:minifyReleaseWithR8', task ':app:l8DexDesugarLibRelease', task ':app:compileReleaseArtProfile', task ':app:compressReleaseAssets', task ':app:extractReleaseVersionControlInfo', task ':file_picker:createFullJarRelease', task ':file_picker:extractProguardFiles', task ':flutter_plugin_android_lifecycle:createFullJarRelease', task ':flutter_plugin_android_lifecycle:extractProguardFiles', task ':flutter_plugin_android_lifecycle:generateReleaseLintModel', task ':flutter_plugin_android_lifecycle:prepareLintJarForPublish', task ':file_picker:generateReleaseLintModel', task ':file_picker:prepareLintJarForPublish', task ':flutter_local_notifications:createFullJarRelease', task ':flutter_local_notifications:extractProguardFiles', task ':flutter_local_notifications:generateReleaseLintModel', task ':flutter_local_notifications:prepareLintJarForPublish', task ':package_info_plus:createFullJarRelease', task ':package_info_plus:extractProguardFiles', task ':package_info_plus:generateReleaseLintModel', task ':package_info_plus:prepareLintJarForPublish', task ':path_provider_android:createFullJarRelease', task ':path_provider_android:extractProguardFiles', task ':path_provider_android:generateReleaseLintModel', task ':path_provider_android:prepareLintJarForPublish', task ':shared_preferences_android:createFullJarRelease', task ':shared_preferences_android:extractProguardFiles', task ':shared_preferences_android:generateReleaseLintModel', task ':shared_preferences_android:prepareLintJarForPublish', task ':app:generateReleaseLintVitalReportModel', task ':file_picker:stripReleaseDebugSymbols', task ':file_picker:copyReleaseJniLibsProjectAndLocalJars', task ':file_picker:extractDeepLinksForAarRelease', task ':file_picker:extractReleaseAnnotations', task ':file_picker:mergeReleaseConsumerProguardFiles', task ':file_picker:mergeReleaseJavaResource', task ':file_picker:syncReleaseLibJars', task ':file_picker:bundleReleaseLocalLintAar', task ':flutter_local_notifications:stripReleaseDebugSymbols', task ':flutter_local_notifications:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_local_notifications:extractDeepLinksForAarRelease', task ':flutter_local_notifications:extractReleaseAnnotations', task ':flutter_local_notifications:mergeReleaseConsumerProguardFiles', task ':flutter_local_notifications:mergeReleaseJavaResource', task ':flutter_local_notifications:syncReleaseLibJars', task ':flutter_local_notifications:bundleReleaseLocalLintAar', task ':flutter_plugin_android_lifecycle:stripReleaseDebugSymbols', task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_plugin_android_lifecycle:extractDeepLinksForAarRelease', task ':flutter_plugin_android_lifecycle:extractReleaseAnnotations', task ':flutter_plugin_android_lifecycle:mergeReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:mergeReleaseJavaResource', task ':flutter_plugin_android_lifecycle:syncReleaseLibJars', task ':flutter_plugin_android_lifecycle:bundleReleaseLocalLintAar', task ':package_info_plus:stripReleaseDebugSymbols', task ':package_info_plus:copyReleaseJniLibsProjectAndLocalJars', task ':package_info_plus:extractDeepLinksForAarRelease', task ':package_info_plus:extractReleaseAnnotations', task ':package_info_plus:mergeReleaseConsumerProguardFiles', task ':package_info_plus:mergeReleaseJavaResource', task ':package_info_plus:syncReleaseLibJars', task ':package_info_plus:bundleReleaseLocalLintAar', task ':path_provider_android:stripReleaseDebugSymbols', task ':path_provider_android:copyReleaseJniLibsProjectAndLocalJars', task ':path_provider_android:extractDeepLinksForAarRelease', task ':path_provider_android:extractReleaseAnnotations', task ':path_provider_android:mergeReleaseConsumerProguardFiles', task ':path_provider_android:mergeReleaseJavaResource', task ':path_provider_android:syncReleaseLibJars', task ':path_provider_android:bundleReleaseLocalLintAar', task ':shared_preferences_android:stripReleaseDebugSymbols', task ':shared_preferences_android:copyReleaseJniLibsProjectAndLocalJars', task ':shared_preferences_android:extractDeepLinksForAarRelease', task ':shared_preferences_android:extractReleaseAnnotations', task ':shared_preferences_android:mergeReleaseConsumerProguardFiles', task ':shared_preferences_android:mergeReleaseJavaResource', task ':shared_preferences_android:syncReleaseLibJars', task ':shared_preferences_android:bundleReleaseLocalLintAar', task ':flutter_plugin_android_lifecycle:writeReleaseLintModelMetadata', task ':file_picker:lintVitalAnalyzeRelease', task ':file_picker:writeReleaseLintModelMetadata', task ':flutter_local_notifications:lintVitalAnalyzeRelease', task ':flutter_local_notifications:writeReleaseLintModelMetadata', task ':flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease', task ':package_info_plus:lintVitalAnalyzeRelease', task ':package_info_plus:writeReleaseLintModelMetadata', task ':path_provider_android:lintVitalAnalyzeRelease', task ':path_provider_android:writeReleaseLintModelMetadata', task ':shared_preferences_android:lintVitalAnalyzeRelease', task ':shared_preferences_android:writeReleaseLintModelMetadata', task ':app:lintVitalAnalyzeRelease', task ':file_picker:generateReleaseLintVitalModel', task ':flutter_local_notifications:generateReleaseLintVitalModel', task ':flutter_plugin_android_lifecycle:generateReleaseLintVitalModel', task ':package_info_plus:generateReleaseLintVitalModel', task ':path_provider_android:generateReleaseLintVitalModel', task ':shared_preferences_android:generateReleaseLintVitalModel', task ':app:lintVitalReportRelease', task ':app:lintVitalRelease', task ':app:convertShrunkResourcesToBinaryRelease', task ':app:optimizeReleaseResources', task ':app:collectReleaseDependencies', task ':app:sdkReleaseDependencyData', task ':app:validateSigningRelease', task ':app:writeReleaseAppMetadata', task ':app:writeReleaseSigningConfigVersions', task ':app:packageRelease', task ':app:createReleaseApkListingFileRedirect', task ':app:assembleRelease', task ':file_picker:bundleReleaseAar', task ':file_picker:mapReleaseSourceSetPaths', task ':file_picker:mergeReleaseResources', task ':flutter_plugin_android_lifecycle:compileReleaseLibraryResources', task ':file_picker:verifyReleaseResources', task ':file_picker:assembleRelease', task ':flutter_local_notifications:bundleReleaseAar', task ':flutter_local_notifications:mapReleaseSourceSetPaths', task ':flutter_local_notifications:mergeReleaseResources', task ':flutter_local_notifications:verifyReleaseResources', task ':flutter_local_notifications:assembleRelease', task ':flutter_plugin_android_lifecycle:bundleReleaseAar', task ':flutter_plugin_android_lifecycle:mapReleaseSourceSetPaths', task ':flutter_plugin_android_lifecycle:mergeReleaseResources', task ':flutter_plugin_android_lifecycle:verifyReleaseResources', task ':flutter_plugin_android_lifecycle:assembleRelease', task ':package_info_plus:bundleReleaseAar', task ':package_info_plus:mapReleaseSourceSetPaths', task ':package_info_plus:mergeReleaseResources', task ':package_info_plus:verifyReleaseResources', task ':package_info_plus:assembleRelease', task ':path_provider_android:bundleReleaseAar', task ':path_provider_android:mapReleaseSourceSetPaths', task ':path_provider_android:mergeReleaseResources', task ':path_provider_android:verifyReleaseResources', task ':path_provider_android:assembleRelease', task ':shared_preferences_android:bundleReleaseAar', task ':shared_preferences_android:mapReleaseSourceSetPaths', task ':shared_preferences_android:mergeReleaseResources', task ':shared_preferences_android:verifyReleaseResources', task ':shared_preferences_android:assembleRelease']
+[   +1 ms] Tasks that were excluded: []
+[        ] work action Parameters of FilterShrinkerRulesTransform (Thread[Execution worker Thread 2,5,main]) started.
+[        ] work action Parameters of ExtractAarTransform (Thread[included builds,5,main]) started.
+[        ] work action Parameters of ExtractAarTransform (Thread[included builds,5,main]) started.
+[        ] Resolve mutations for :app:ReleaseMinSdkCheck (Thread[included builds,5,main]) started.
+[        ] :app:ReleaseMinSdkCheck (Thread[included builds,5,main]) started.
+[        ] > Task :app:ReleaseMinSdkCheck
+[        ] Caching disabled for task ':app:ReleaseMinSdkCheck' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:ReleaseMinSdkCheck' is not up-to-date because:
+[        ]   Task has not declared any outputs despite executing actions.
+[        ] Resolve mutations for :app:compileFlutterBuildRelease (Thread[included builds,5,main]) started.
+[        ] :app:compileFlutterBuildRelease (Thread[included builds,5,main]) started.
+[+1991 ms] > Task :app:compileFlutterBuildRelease
+[        ] Caching disabled for task ':app:compileFlutterBuildRelease' because:
+[        ]   Build cache is disabled
+[        ]   Caching has not been enabled for the task
+[        ] Task ':app:compileFlutterBuildRelease' is not up-to-date because:
+[   +1 ms]   Task has failed previously.
+[   +2 ms] Starting process 'command 'C:\flutter\bin\flutter.bat''. Working directory: D:\My Projects\ConsistencyMobile Command: C:\flutter\bin\flutter.bat --verbose assemble --no-version-check --depfile D:\My Projects\ConsistencyMobile\build\app\intermediates\flutter\release/flutter_build.d --output D:\My Projects\ConsistencyMobile\build\app\intermediates\flutter\release -dTargetFile=lib\main.dart -dTargetPlatform=android -dBuildMode=release -dTrackWidgetCreation=true -dTreeShakeIcons=true --DartDefines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049MmM5ZWIyMDczOQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MDUyZjMxZDExNQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4z -dFlavor= -dAndroidArchs=android-arm android-arm64 android-x64 -dMinSdkVersion=24 android_aot_bundle_release_android-arm android_aot_bundle_release_android-arm64 android_aot_bundle_release_android-x64
+[        ] Successfully started process 'command 'C:\flutter\bin\flutter.bat''
+[        ] [ +136 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[   +1 ms] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [  +11 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [  +67 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [  +39 ms] Initializing file store
+[        ] [  +25 ms] Done initializing file store
+[        ] [ +213 ms] Skipping target: gen_dart_plugin_registrant
+[        ] [   +3 ms] Skipping target: dart_build
+[        ] [        ] Skipping target: gen_localizations
+[        ] [   +2 ms] Skipping target: install_code_assets
+[ +259 ms] [+1073 ms] kernel_snapshot_program: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\csv.dart,C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\csv_settings_autodetection.dart,C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\src\complex_converter.dart,C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\src\csv_parser.dart,C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\csv_to_list_converter.dart,C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\list_to_csv_converter.dart,C:\Users\Admin\AppData\Local\Pub\Cache\hosted\pub.dev\csv-6.0.0\lib\src\csv_argument_errors.dart}
+[ +109 ms] [  +15 ms] C:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk_product/ --target=flutter --no-print-incremental-dependencies -DFLUTTER_VERSION=3.41.5 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=2c9eb20739 -DFLUTTER_ENGINE_REVISION=052f31d115 -DFLUTTER_DART_VERSION=3.11.3 -DFLUTTER_APP_FLAVOR= -Ddart.vm.profile=false -Ddart.vm.product=true --delete-tostring-package-uri=dart:ui --delete-tostring-package-uri=package:flutter --aot --tfa --target-os android --packages D:\My Projects\ConsistencyMobile\.dart_tool\package_config.json --output-dill D:\My Projects\ConsistencyMobile\.dart_tool\flutter_build\d68774488f26a7a81c687b1331627796\app.dill --depfile D:\My Projects\ConsistencyMobile\.dart_tool\flutter_build\d68774488f26a7a81c687b1331627796\kernel_snapshot_program.d --source file:///D:/My%20Projects/ConsistencyMobile/.dart_tool/flutter_build/dart_plugin_registrant.dart --source package:flutter/src/dart_plugin_registrant.dart -Dflutter.dart_plugin_registrant=file:///D:/My%20Projects/ConsistencyMobile/.dart_tool/flutter_build/dart_plugin_registrant.dart --verbosity=error package:consistency/main.dart
+[+19390 ms] [+19440 ms] kernel_snapshot_program: Complete
+[ +611 ms] [ +563 ms] Skipping target: android_aot_release_android-arm
+[        ] [  +47 ms] Skipping target: android_aot_release_android-arm64
+[  +93 ms] [  +48 ms] Skipping target: android_aot_release_android-x64
+[        ] [        ] aot_android_asset_bundle: Starting due to {}
+[ +200 ms] [ +283 ms] Manifest contained wildcard assets. Inserting missing file into build graph to force rerun. for more information see #56466.
+[  +96 ms] [  +10 ms] shaderc command: [C:\flutter\bin\cache\artifacts\engine\windows-x64\impellerc.exe, --sksl, --runtime-stage-gles, --runtime-stage-gles3, --runtime-stage-vulkan, --iplr, --sl=D:\My Projects\ConsistencyMobile\build\app\intermediates\flutter\release\flutter_assets\shaders/ink_sparkle.frag, --spirv=D:\My Projects\ConsistencyMobile\build\app\intermediates\flutter\release\flutter_assets\shaders/ink_sparkle.frag.spirv, --input=C:\flutter\packages\flutter\lib\src\material\shaders\ink_sparkle.frag, --input-type=frag, --include=C:\flutter\packages\flutter\lib\src\material\shaders, --include=C:\flutter\bin\cache\artifacts\engine\windows-x64\shader_lib]
+[        ] [   +1 ms] shaderc command: [C:\flutter\bin\cache\artifacts\engine\windows-x64\impellerc.exe, --sksl, --runtime-stage-gles, --runtime-stage-gles3, --runtime-stage-vulkan, --iplr, --sl=D:\My Projects\ConsistencyMobile\build\app\intermediates\flutter\release\flutter_assets\shaders/stretch_effect.frag, --spirv=D:\My Projects\ConsistencyMobile\build\app\intermediates\flutter\release\flutter_assets\shaders/stretch_effect.frag.spirv, --input=C:\flutter\packages\flutter\lib\src\material\shaders\stretch_effect.frag, --input-type=frag, --include=C:\flutter\packages\flutter\lib\src\material\shaders, --include=C:\flutter\bin\cache\artifacts\engine\windows-x64\shader_lib]
+[        ] [  +64 ms] Running command: C:\flutter\bin\cache\dart-sdk\bin\dart.exe C:\flutter\bin\cache\artifacts\engine\windows-x64\const_finder.dart.snapshot --kernel-file D:\My Projects\ConsistencyMobile\.dart_tool\flutter_build\d68774488f26a7a81c687b1331627796\app.dill --class-library-uri package:flutter/src/widgets/icon_data.dart --class-name IconData --annotation-class-name _StaticIconProvider --annotation-class-library-uri package:flutter/src/widgets/icon_data.dart
+flutter : [+1697 ms] 
+[+1660 ms] This 
+application cannot tree 
+shake icons fonts. It has 
+non-constant instances of 
+IconData at the following 
+locations:
+At line:1 char:1
++ flutter build apk -v > 
+build_error_gradle.txt 
+2>&1 ; Get-Content buil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: ([+1  
+  697 ms] [+16...wing lo   
+ cations::String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+[   +1 ms] [   +1 ms]   - f
+ile:///D:/My%20Projects/Con
+sistencyMobile/lib/ui/scree
+ns/home_screen.dart:247:31
+[        ] [        ]   - f
+ile:///D:/My%20Projects/Con
+sistencyMobile/lib/ui/scree
+ns/insights_screen.dart:164
+:29
+[        ] [   +2 ms] Persisting file store
+[        ] [  +22 ms] Done persisting file store
+[ +108 ms] [  +39 ms] 
+Target 
+aot_android_asset_bundle 
+failed: Error: Avoid 
+non-constant invocations 
+of IconData or try to 
+build again with 
+--no-tree-shake-icons.
+[        ]            #0   
+   throwToolExit (package:f
+lutter_tools/src/base/commo
+n.dart:34:3)
+[        ]            #1   
+   IconTreeShaker._findCons
+tants (package:flutter_tool
+s/src/build_system/targets/
+icon_tree_shaker.dart:327:7
+)
+[        ]            
+<asynchronous suspension>
+[        ]            #2   
+   IconTreeShaker._getIconD
+ata (package:flutter_tools/
+src/build_system/targets/ic
+on_tree_shaker.dart:113:45)
+[        ]            
+<asynchronous suspension>
+[        ]            #3   
+   
+IconTreeShaker.subsetFont (
+package:flutter_tools/src/b
+uild_system/targets/icon_tr
+ee_shaker.dart:181:5)
+[        ]            
+<asynchronous suspension>
+[        ]            #4   
+   copyAssets.<anonymous 
+closure> (package:flutter_t
+ools/src/build_system/targe
+ts/assets.dart:151:25)
+[        ]            
+<asynchronous suspension>
+[        ]            #5   
+   Future.wait.<anonymous 
+closure> (dart:async/future
+.dart:546:21)
+[        ]            
+<asynchronous suspension>
+[        ]            #6   
+   copyAssets (package:flut
+ter_tools/src/build_system/
+targets/assets.dart:111:3)
+[        ]            
+<asynchronous suspension>
+[        ]            #7   
+   
+AndroidAssetBundle.build (p
+ackage:flutter_tools/src/bu
+ild_system/targets/android.
+dart:75:34)
+[        ]            
+<asynchronous suspension>
+[        ]            #8   
+   _BuildInstance._invokeIn
+ternal (package:flutter_too
+ls/src/build_system/build_s
+ystem.dart:937:9)
+[        ]            
+<asynchronous suspension>
+[        ]            #9   
+   Future.wait.<anonymous 
+closure> (dart:async/future
+.dart:546:21)
+[        ]            
+<asynchronous suspension>
+[        ]            #10  
+   _BuildInstance.invokeTar
+get (package:flutter_tools/
+src/build_system/build_syst
+em.dart:875:32)
+[        ]            
+<asynchronous suspension>
+[        ]            #11  
+   Future.wait.<anonymous 
+closure> (dart:async/future
+.dart:546:21)
+[        ]            
+<asynchronous suspension>
+[        ]            #12  
+   _BuildInstance.invokeTar
+get (package:flutter_tools/
+src/build_system/build_syst
+em.dart:875:32)
+[        ]            
+<asynchronous suspension>
+[        ]            #13  
+   
+FlutterBuildSystem.build (p
+ackage:flutter_tools/src/bu
+ild_system/build_system.dar
+t:684:16)
+[        ]            
+<asynchronous suspension>
+[        ]            #14  
+   
+AssembleCommand.runCommand 
+(package:flutter_tools/src/
+commands/assemble.dart:365:
+32)
+[        ]            
+<asynchronous suspension>
+[        ]            #15  
+   FlutterCommand.run.<anon
+ymous closure> (package:flu
+tter_tools/src/runner/flutt
+er_command.dart:1590:27)
+[        ]            
+<asynchronous suspension>
+[        ]            #16  
+   
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+[        ]            
+<asynchronous suspension>
+[        ]            #17  
+   
+CommandRunner.runCommand (p
+ackage:args/command_runner.
+dart:212:13)
+[        ]            
+<asynchronous suspension>
+[        ]            #18  
+   FlutterCommandRunner.run
+Command.<anonymous 
+closure> (package:flutter_t
+ools/src/runner/flutter_com
+mand_runner.dart:496:9)
+[        ]            
+<asynchronous suspension>
+[        ]            #19  
+   
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+[        ]            
+<asynchronous suspension>
+[        ]            #20  
+   FlutterCommandRunner.run
+Command (package:flutter_to
+ols/src/runner/flutter_comm
+and_runner.dart:431:5)
+[        ]            
+<asynchronous suspension>
+[        ]            #21  
+   FlutterCommandRunner.run
+.<anonymous closure> (packa
+ge:flutter_tools/src/runner
+/flutter_command_runner.dar
+t:307:33)
+[        ]            
+<asynchronous suspension>
+[        ]            #22  
+   run.<anonymous 
+closure>.<anonymous 
+closure> (package:flutter_t
+ools/runner.dart:104:11)
+[        ]            
+<asynchronous suspension>
+[        ]            #23  
+   
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+[        ]            
+<asynchronous suspension>
+[        ]            #24  
+   main (package:flutter_to
+ols/executable.dart:103:3)
+[        ]            
+<asynchronous suspension>
+[   +1 ms] [  +13 ms] "flutter assemble" took 23,648ms.
+[  +75 ms] [  +98 ms] 
+[        ]            #0   
+   throwToolExit (package:f
+lutter_tools/src/base/commo
+n.dart:34:3)
+[   +1 ms]            #1   
+   
+AssembleCommand.runCommand 
+(package:flutter_tools/src/
+commands/assemble.dart:383:
+7)
+[        ]            
+<asynchronous suspension>
+[        ]            #2   
+   FlutterCommand.run.<anon
+ymous closure> (package:flu
+tter_tools/src/runner/flutt
+er_command.dart:1590:27)
+[        ]            
+<asynchronous suspension>
+[        ]            #3   
+   
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+[        ] [        ] Running 1 shutdown hook
+[        ]            
+<asynchronous suspension>
+[        ]            #4   
+   
+CommandRunner.runCommand (p
+ackage:args/command_runner.
+dart:212:13)
+[        ]            
+<asynchronous suspension>
+[        ]            #5   
+   FlutterCommandRunner.run
+Command.<anonymous 
+closure> (package:flutter_t
+ools/src/runner/flutter_com
+mand_runner.dart:496:9)
+[        ]            
+<asynchronous suspension>
+[        ]            #6   
+   
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+[        ]            
+<asynchronous suspension>
+[        ]            #7   
+   FlutterCommandRunner.run
+Command (package:flutter_to
+ols/src/runner/flutter_comm
+and_runner.dart:431:5)
+[        ]            
+<asynchronous suspension>
+[        ]            #8   
+   FlutterCommandRunner.run
+.<anonymous closure> (packa
+ge:flutter_tools/src/runner
+/flutter_command_runner.dar
+t:307:33)
+[        ]            
+<asynchronous suspension>
+[        ]            #9   
+   run.<anonymous 
+closure>.<anonymous 
+closure> (package:flutter_t
+ools/runner.dart:104:11)
+[        ]            
+<asynchronous suspension>
+[        ] [   +1 ms] Shutdown hooks complete
+[        ]            #10  
+   
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+[        ]            
+<asynchronous suspension>
+[        ]            #11  
+   main (package:flutter_to
+ols/executable.dart:103:3)
+[        ]            
+<asynchronous suspension>
+[ +192 ms] [ +195 ms] exiting with code 1
+[        ] > Task :app:compileFlutterBuildRelease FAILED
+[ +200 ms] Build 358af285-395d-4d2f-86c0-303991eca6cc is closed
+[        ] [Incubating] Problems report is available at: file:///D:/My%20Projects/ConsistencyMobile/build/reports/problems/problems-report.html
+[        ] FAILURE: Build 
+failed with an exception.
+[        ] * What went 
+wrong:
+[        ] Execution 
+failed for task ':app:compi
+leFlutterBuildRelease'.
+[        ] > Process 
+'command 'C:\flutter\bin\fl
+utter.bat'' finished with 
+non-zero exit value 1
+[        ] * Try:
+[        ] > Run with 
+--debug option to get more 
+log output.
+[        ] > Run with 
+--scan to get full 
+insights.
+[        ] > Get more help 
+at https://help.gradle.org.
+[        ] * Exception is:
+[        ] org.gradle.api.t
+asks.TaskExecutionException
+: Execution failed for 
+task ':app:compileFlutterBu
+ildRelease'.
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ExecuteActionsTaskExecuter
+.lambda$executeIfValid$1(Ex
+ecuteActionsTaskExecuter.ja
+va:130)
+[        ] 	at org.gradle.i
+nternal.Try$Failure.ifSucce
+ssfulOrElse(Try.java:293)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ExecuteActionsTaskExecuter
+.executeIfValid(ExecuteActi
+onsTaskExecuter.java:128)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ExecuteActionsTaskExecuter
+.execute(ExecuteActionsTask
+Executer.java:116)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ProblemsTaskPathTrackingTa
+skExecuter.execute(Problems
+TaskPathTrackingTaskExecute
+r.java:41)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.FinalizePropertiesTaskExec
+uter.execute(FinalizeProper
+tiesTaskExecuter.java:46)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ResolveTaskExecutionModeEx
+ecuter.execute(ResolveTaskE
+xecutionModeExecuter.java:5
+1)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.SkipTaskWithNoActionsExecu
+ter.execute(SkipTaskWithNoA
+ctionsExecuter.java:57)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.SkipOnlyIfTaskExecuter.exe
+cute(SkipOnlyIfTaskExecuter
+.java:74)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.CatchExceptionTaskExecuter
+.execute(CatchExceptionTask
+Executer.java:36)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter$1.
+executeTask(EventFiringTask
+Executer.java:77)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter$1.
+call(EventFiringTaskExecute
+r.java:55)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter$1.
+call(EventFiringTaskExecute
+r.java:52)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:210)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:205)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:67)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:167)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.call(De
+faultBuildOperationRunner.j
+ava:54)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter.ex
+ecute(EventFiringTaskExecut
+er.java:52)
+[        ] 	at org.gradle.e
+xecution.plan.LocalTaskNode
+Executor.execute(LocalTaskN
+odeExecutor.java:42)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$InvokeNod
+eExecutorsAction.execute(De
+faultTaskExecutionGraph.jav
+a:331)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$InvokeNod
+eExecutorsAction.execute(De
+faultTaskExecutionGraph.jav
+a:318)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$BuildOper
+ationAwareExecutionAction.l
+ambda$execute$0(DefaultTask
+ExecutionGraph.java:314)
+[        ] 	at org.gradle.i
+nternal.operations.CurrentB
+uildOperationRef.with(Curre
+ntBuildOperationRef.java:85
+)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$BuildOper
+ationAwareExecutionAction.e
+xecute(DefaultTaskExecution
+Graph.java:314)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$BuildOper
+ationAwareExecutionAction.e
+xecute(DefaultTaskExecution
+Graph.java:303)
+[        ] 	at org.gradle.e
+xecution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.execu
+te(DefaultPlanExecutor.java
+:459)
+[        ] 	at org.gradle.e
+xecution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.run(D
+efaultPlanExecutor.java:376
+)
+[        ] 	at org.gradle.e
+xecution.plan.DefaultPlanEx
+ecutor.process(DefaultPlanE
+xecutor.java:111)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph.executeWi
+thServices(DefaultTaskExecu
+tionGraph.java:138)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph.execute(D
+efaultTaskExecutionGraph.ja
+va:123)
+[        ] 	at org.gradle.e
+xecution.SelectedTaskExecut
+ionAction.execute(SelectedT
+askExecutionAction.java:35)
+[        ] 	at org.gradle.e
+xecution.DryRunBuildExecuti
+onAction.execute(DryRunBuil
+dExecutionAction.java:51)
+[        ] 	at org.gradle.e
+xecution.BuildOperationFiri
+ngBuildWorkerExecutor$Execu
+teTasks.call(BuildOperation
+FiringBuildWorkerExecutor.j
+ava:54)
+[        ] 	at org.gradle.e
+xecution.BuildOperationFiri
+ngBuildWorkerExecutor$Execu
+teTasks.call(BuildOperation
+FiringBuildWorkerExecutor.j
+ava:43)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:210)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:205)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:67)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:167)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.call(De
+faultBuildOperationRunner.j
+ava:54)
+[        ] 	at org.gradle.e
+xecution.BuildOperationFiri
+ngBuildWorkerExecutor.execu
+te(BuildOperationFiringBuil
+dWorkerExecutor.java:40)
+[        ] 	at org.gradle.i
+nternal.build.DefaultBuildL
+ifecycleController.lambda$e
+xecuteTasks$10(DefaultBuild
+LifecycleController.java:31
+3)
+[        ] 	at org.gradle.i
+nternal.model.StateTransiti
+onController.doTransition(S
+tateTransitionController.ja
+va:266)
+[        ] 	at org.gradle.i
+nternal.model.StateTransiti
+onController.lambda$tryTran
+sition$8(StateTransitionCon
+troller.java:177)
+[        ] 	at org.gradle.i
+nternal.work.DefaultSynchro
+nizer.withLock(DefaultSynch
+ronizer.java:46)
+[   +1 ms] 	at org.gradle.i
+nternal.model.StateTransiti
+onController.tryTransition(
+StateTransitionController.j
+ava:177)
+[        ] 	at org.gradle.i
+nternal.build.DefaultBuildL
+ifecycleController.executeT
+asks(DefaultBuildLifecycleC
+ontroller.java:304)
+[        ] 	at org.gradle.i
+nternal.build.DefaultBuildW
+orkGraphController$DefaultB
+uildWorkGraph.runWork(Defau
+ltBuildWorkGraphController.
+java:220)
+[        ] 	at org.gradle.i
+nternal.work.DefaultWorkerL
+easeService.withLocks(Defau
+ltWorkerLeaseService.java:2
+63)
+[        ] 	at org.gradle.i
+nternal.work.DefaultWorkerL
+easeService.runAsWorkerThre
+ad(DefaultWorkerLeaseServic
+e.java:127)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController.doRun(Default
+BuildController.java:181)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController.access$000(De
+faultBuildController.java:5
+0)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController$BuildOpRunnab
+le.lambda$run$0(DefaultBuil
+dController.java:198)
+[        ] 	at org.gradle.i
+nternal.operations.CurrentB
+uildOperationRef.with(Curre
+ntBuildOperationRef.java:85
+)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController$BuildOpRunnab
+le.run(DefaultBuildControll
+er.java:198)
+[        ] 	at java.base/ja
+va.util.concurrent.Executor
+s$RunnableAdapter.call(Exec
+utors.java:539)
+[        ] 	at java.base/ja
+va.util.concurrent.FutureTa
+sk.run(FutureTask.java:264)
+[        ] 	at org.gradle.i
+nternal.concurrent.Executor
+Policy$CatchAndRecordFailur
+es.onExecute(ExecutorPolicy
+.java:64)
+[        ] 	at org.gradle.i
+nternal.concurrent.Abstract
+ManagedExecutor$1.run(Abstr
+actManagedExecutor.java:48)
+[   +1 ms] 	at java.base/ja
+va.util.concurrent.ThreadPo
+olExecutor.runWorker(Thread
+PoolExecutor.java:1136)
+[        ] 	at java.base/ja
+va.util.concurrent.ThreadPo
+olExecutor$Worker.run(Threa
+dPoolExecutor.java:635)
+[        ] 	at java.base/ja
+va.lang.Thread.run(Thread.j
+ava:840)
+[        ] Caused by: org.g
+radle.process.internal.Exec
+Exception: Process 
+'command 'C:\flutter\bin\fl
+utter.bat'' finished with 
+non-zero exit value 1
+[        ] 	at org.gradle.p
+rocess.internal.DefaultExec
+Handle$ExecResultImpl.asser
+tNormalExitValue(DefaultExe
+cHandle.java:442)
+[        ] 	at org.gradle.p
+rocess.internal.DefaultExec
+Action.execute(DefaultExecA
+ction.java:49)
+[        ] 	at org.gradle.p
+rocess.internal.DefaultExec
+ActionFactory.exec(DefaultE
+xecActionFactory.java:216)
+[        ] 	at org.gradle.p
+rocess.internal.DefaultExec
+Operations.exec(DefaultExec
+Operations.java:37)
+[        ] 	at com.flutter.
+gradle.tasks.BaseFlutterTas
+kHelper.buildBundle(BaseFlu
+tterTaskHelper.kt:159)
+[        ] 	at com.flutter.
+gradle.tasks.BaseFlutterTas
+k.buildBundle(BaseFlutterTa
+sk.kt:143)
+[        ] 	at com.flutter.
+gradle.tasks.FlutterTaskHel
+per.build$gradle(FlutterTas
+kHelper.kt:90)
+[        ] 	at com.flutter.
+gradle.tasks.FlutterTask.bu
+ild(FlutterTask.kt:51)
+[        ] 	at java.base/jd
+k.internal.reflect.NativeMe
+thodAccessorImpl.invoke0(Na
+tive Method)
+[        ] 	at java.base/jd
+k.internal.reflect.NativeMe
+thodAccessorImpl.invoke(Nat
+iveMethodAccessorImpl.java:
+77)
+[        ] 	at java.base/jd
+k.internal.reflect.Delegati
+ngMethodAccessorImpl.invoke
+(DelegatingMethodAccessorIm
+pl.java:43)
+[        ] 	at java.base/ja
+va.lang.reflect.Method.invo
+ke(Method.java:569)
+[        ] 	at org.gradle.i
+nternal.reflect.JavaMethod.
+invoke(JavaMethod.java:125)
+[   +1 ms] 	at org.gradle.a
+pi.internal.project.taskfac
+tory.StandardTaskAction.doE
+xecute(StandardTaskAction.j
+ava:58)
+[        ] 	at org.gradle.a
+pi.internal.project.taskfac
+tory.StandardTaskAction.exe
+cute(StandardTaskAction.jav
+a:51)
+[        ] 	at org.gradle.a
+pi.internal.project.taskfac
+tory.StandardTaskAction.exe
+cute(StandardTaskAction.jav
+a:29)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.TaskExecution$3.run(TaskEx
+ecution.java:244)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$1.execu
+te(DefaultBuildOperationRun
+ner.java:30)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$1.execu
+te(DefaultBuildOperationRun
+ner.java:27)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:67)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:167)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.run(Def
+aultBuildOperationRunner.ja
+va:48)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.TaskExecution.executeActio
+n(TaskExecution.java:229)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.TaskExecution.executeActio
+ns(TaskExecution.java:212)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.TaskExecution.executeWithP
+reviousOutputFiles(TaskExec
+ution.java:195)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.TaskExecution.execute(Task
+Execution.java:162)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteStep.executeInternal(Ex
+ecuteStep.java:105)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteStep.access$000(Execute
+Step.java:44)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteStep$1.call(ExecuteStep
+.java:59)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteStep$1.call(ExecuteStep
+.java:56)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:210)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:205)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:67)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:167)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.call(De
+faultBuildOperationRunner.j
+ava:54)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteStep.execute(ExecuteSte
+p.java:56)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteStep.execute(ExecuteSte
+p.java:44)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Can
+celExecutionStep.execute(Ca
+ncelExecutionStep.java:42)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Tim
+eoutStep.executeWithoutTime
+out(TimeoutStep.java:75)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Tim
+eoutStep.execute(TimeoutSte
+p.java:55)
+[   +1 ms] 	at org.gradle.i
+nternal.execution.steps.Pre
+CreateOutputParentsStep.exe
+cute(PreCreateOutputParents
+Step.java:50)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Pre
+CreateOutputParentsStep.exe
+cute(PreCreateOutputParents
+Step.java:28)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Rem
+ovePreviousOutputsStep.exec
+ute(RemovePreviousOutputsSt
+ep.java:67)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Rem
+ovePreviousOutputsStep.exec
+ute(RemovePreviousOutputsSt
+ep.java:37)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Bro
+adcastChangingOutputsStep.e
+xecute(BroadcastChangingOut
+putsStep.java:61)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Bro
+adcastChangingOutputsStep.e
+xecute(BroadcastChangingOut
+putsStep.java:26)
+[   +1 ms] 	at org.gradle.i
+nternal.execution.steps.Cap
+tureOutputsAfterExecutionSt
+ep.execute(CaptureOutputsAf
+terExecutionStep.java:69)
+[   +1 ms] 	at org.gradle.i
+nternal.execution.steps.Cap
+tureOutputsAfterExecutionSt
+ep.execute(CaptureOutputsAf
+terExecutionStep.java:46)
+[   +1 ms] 	at org.gradle.i
+nternal.execution.steps.Res
+olveInputChangesStep.execut
+e(ResolveInputChangesStep.j
+ava:40)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Res
+olveInputChangesStep.execut
+e(ResolveInputChangesStep.j
+ava:29)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Bui
+ldCacheStep.executeWithoutC
+ache(BuildCacheStep.java:18
+9)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Bui
+ldCacheStep.lambda$execute$
+1(BuildCacheStep.java:75)
+[        ] 	at org.gradle.i
+nternal.Either$Right.fold(E
+ither.java:175)
+[        ] 	at org.gradle.i
+nternal.execution.caching.C
+achingState.fold(CachingSta
+te.java:62)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Bui
+ldCacheStep.execute(BuildCa
+cheStep.java:73)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Bui
+ldCacheStep.execute(BuildCa
+cheStep.java:48)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Sto
+reExecutionStateStep.execut
+e(StoreExecutionStateStep.j
+ava:46)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Sto
+reExecutionStateStep.execut
+e(StoreExecutionStateStep.j
+ava:35)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ski
+pUpToDateStep.executeBecaus
+e(SkipUpToDateStep.java:75)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ski
+pUpToDateStep.lambda$execut
+e$2(SkipUpToDateStep.java:5
+3)
+[        ] 	at java.base/ja
+va.util.Optional.orElseGet(
+Optional.java:364)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ski
+pUpToDateStep.execute(SkipU
+pToDateStep.java:53)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ski
+pUpToDateStep.execute(SkipU
+pToDateStep.java:35)
+[        ] 	at org.gradle.i
+nternal.execution.steps.leg
+acy.MarkSnapshottingInputsF
+inishedStep.execute(MarkSna
+pshottingInputsFinishedStep
+.java:37)
+[        ] 	at org.gradle.i
+nternal.execution.steps.leg
+acy.MarkSnapshottingInputsF
+inishedStep.execute(MarkSna
+pshottingInputsFinishedStep
+.java:27)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Res
+olveIncrementalCachingState
+Step.executeDelegate(Resolv
+eIncrementalCachingStateSte
+p.java:49)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Res
+olveIncrementalCachingState
+Step.executeDelegate(Resolv
+eIncrementalCachingStateSte
+p.java:27)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractResolveCachingStateSte
+p.execute(AbstractResolveCa
+chingStateStep.java:71)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractResolveCachingStateSte
+p.execute(AbstractResolveCa
+chingStateStep.java:39)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Res
+olveChangesStep.execute(Res
+olveChangesStep.java:65)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Res
+olveChangesStep.execute(Res
+olveChangesStep.java:36)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Val
+idateStep.execute(ValidateS
+tep.java:107)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Val
+idateStep.execute(ValidateS
+tep.java:56)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractCaptureStateBeforeExec
+utionStep.execute(AbstractC
+aptureStateBeforeExecutionS
+tep.java:64)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractCaptureStateBeforeExec
+utionStep.execute(AbstractC
+aptureStateBeforeExecutionS
+tep.java:43)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractSkipEmptyWorkStep.exec
+uteWithNonEmptySources(Abst
+ractSkipEmptyWorkStep.java:
+125)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractSkipEmptyWorkStep.exec
+ute(AbstractSkipEmptyWorkSt
+ep.java:56)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Abs
+tractSkipEmptyWorkStep.exec
+ute(AbstractSkipEmptyWorkSt
+ep.java:36)
+[        ] 	at org.gradle.i
+nternal.execution.steps.leg
+acy.MarkSnapshottingInputsS
+tartedStep.execute(MarkSnap
+shottingInputsStartedStep.j
+ava:38)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Loa
+dPreviousExecutionStateStep
+.execute(LoadPreviousExecut
+ionStateStep.java:36)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Loa
+dPreviousExecutionStateStep
+.execute(LoadPreviousExecut
+ionStateStep.java:23)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Han
+dleStaleOutputsStep.execute
+(HandleStaleOutputsStep.jav
+a:75)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Han
+dleStaleOutputsStep.execute
+(HandleStaleOutputsStep.jav
+a:41)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ass
+ignMutableWorkspaceStep.lam
+bda$execute$0(AssignMutable
+WorkspaceStep.java:35)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.TaskExecution$4.withWorksp
+ace(TaskExecution.java:289)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ass
+ignMutableWorkspaceStep.exe
+cute(AssignMutableWorkspace
+Step.java:31)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ass
+ignMutableWorkspaceStep.exe
+cute(AssignMutableWorkspace
+Step.java:22)
+[   +1 ms] 	at org.gradle.i
+nternal.execution.steps.Cho
+osePipelineStep.execute(Cho
+osePipelineStep.java:40)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Cho
+osePipelineStep.execute(Cho
+osePipelineStep.java:23)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteWorkBuildOperationFirin
+gStep.lambda$execute$2(Exec
+uteWorkBuildOperationFiring
+Step.java:67)
+[        ] 	at java.base/ja
+va.util.Optional.orElseGet(
+Optional.java:364)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteWorkBuildOperationFirin
+gStep.execute(ExecuteWorkBu
+ildOperationFiringStep.java
+:67)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Exe
+cuteWorkBuildOperationFirin
+gStep.execute(ExecuteWorkBu
+ildOperationFiringStep.java
+:39)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ide
+ntityCacheStep.execute(Iden
+tityCacheStep.java:46)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ide
+ntityCacheStep.execute(Iden
+tityCacheStep.java:34)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ide
+ntifyStep.execute(IdentifyS
+tep.java:48)
+[        ] 	at org.gradle.i
+nternal.execution.steps.Ide
+ntifyStep.execute(IdentifyS
+tep.java:35)
+[        ] 	at org.gradle.i
+nternal.execution.impl.Defa
+ultExecutionEngine$1.execut
+e(DefaultExecutionEngine.ja
+va:64)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ExecuteActionsTaskExecuter
+.executeIfValid(ExecuteActi
+onsTaskExecuter.java:127)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ExecuteActionsTaskExecuter
+.execute(ExecuteActionsTask
+Executer.java:116)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ProblemsTaskPathTrackingTa
+skExecuter.execute(Problems
+TaskPathTrackingTaskExecute
+r.java:41)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.FinalizePropertiesTaskExec
+uter.execute(FinalizeProper
+tiesTaskExecuter.java:46)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.ResolveTaskExecutionModeEx
+ecuter.execute(ResolveTaskE
+xecutionModeExecuter.java:5
+1)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.SkipTaskWithNoActionsExecu
+ter.execute(SkipTaskWithNoA
+ctionsExecuter.java:57)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.SkipOnlyIfTaskExecuter.exe
+cute(SkipOnlyIfTaskExecuter
+.java:74)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.CatchExceptionTaskExecuter
+.execute(CatchExceptionTask
+Executer.java:36)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter$1.
+executeTask(EventFiringTask
+Executer.java:77)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter$1.
+call(EventFiringTaskExecute
+r.java:55)
+[   +2 ms] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter$1.
+call(EventFiringTaskExecute
+r.java:52)
+[   +1 ms] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:210)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:205)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:67)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:167)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.call(De
+faultBuildOperationRunner.j
+ava:54)
+[        ] 	at org.gradle.a
+pi.internal.tasks.execution
+.EventFiringTaskExecuter.ex
+ecute(EventFiringTaskExecut
+er.java:52)
+[        ] 	at org.gradle.e
+xecution.plan.LocalTaskNode
+Executor.execute(LocalTaskN
+odeExecutor.java:42)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$InvokeNod
+eExecutorsAction.execute(De
+faultTaskExecutionGraph.jav
+a:331)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$InvokeNod
+eExecutorsAction.execute(De
+faultTaskExecutionGraph.jav
+a:318)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$BuildOper
+ationAwareExecutionAction.l
+ambda$execute$0(DefaultTask
+ExecutionGraph.java:314)
+[        ] 	at org.gradle.i
+nternal.operations.CurrentB
+uildOperationRef.with(Curre
+ntBuildOperationRef.java:85
+)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$BuildOper
+ationAwareExecutionAction.e
+xecute(DefaultTaskExecution
+Graph.java:314)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph$BuildOper
+ationAwareExecutionAction.e
+xecute(DefaultTaskExecution
+Graph.java:303)
+[        ] 	at org.gradle.e
+xecution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.execu
+te(DefaultPlanExecutor.java
+:459)
+[        ] 	at org.gradle.e
+xecution.plan.DefaultPlanEx
+ecutor$ExecutorWorker.run(D
+efaultPlanExecutor.java:376
+)
+[        ] 	at org.gradle.e
+xecution.plan.DefaultPlanEx
+ecutor.process(DefaultPlanE
+xecutor.java:111)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph.executeWi
+thServices(DefaultTaskExecu
+tionGraph.java:138)
+[        ] 	at org.gradle.e
+xecution.taskgraph.DefaultT
+askExecutionGraph.execute(D
+efaultTaskExecutionGraph.ja
+va:123)
+[        ] 	at org.gradle.e
+xecution.SelectedTaskExecut
+ionAction.execute(SelectedT
+askExecutionAction.java:35)
+[        ] 	at org.gradle.e
+xecution.DryRunBuildExecuti
+onAction.execute(DryRunBuil
+dExecutionAction.java:51)
+[        ] 	at org.gradle.e
+xecution.BuildOperationFiri
+ngBuildWorkerExecutor$Execu
+teTasks.call(BuildOperation
+FiringBuildWorkerExecutor.j
+ava:54)
+[        ] 	at org.gradle.e
+xecution.BuildOperationFiri
+ngBuildWorkerExecutor$Execu
+teTasks.call(BuildOperation
+FiringBuildWorkerExecutor.j
+ava:43)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:210)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$Callabl
+eBuildOperationWorker.execu
+te(DefaultBuildOperationRun
+ner.java:205)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:67)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner$2.execu
+te(DefaultBuildOperationRun
+ner.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:167)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.execute
+(DefaultBuildOperationRunne
+r.java:60)
+[        ] 	at org.gradle.i
+nternal.operations.DefaultB
+uildOperationRunner.call(De
+faultBuildOperationRunner.j
+ava:54)
+[   +1 ms] 	at org.gradle.e
+xecution.BuildOperationFiri
+ngBuildWorkerExecutor.execu
+te(BuildOperationFiringBuil
+dWorkerExecutor.java:40)
+[        ] 	at org.gradle.i
+nternal.build.DefaultBuildL
+ifecycleController.lambda$e
+xecuteTasks$10(DefaultBuild
+LifecycleController.java:31
+3)
+[        ] 	at org.gradle.i
+nternal.model.StateTransiti
+onController.doTransition(S
+tateTransitionController.ja
+va:266)
+[        ] 	at org.gradle.i
+nternal.model.StateTransiti
+onController.lambda$tryTran
+sition$8(StateTransitionCon
+troller.java:177)
+[        ] 	at org.gradle.i
+nternal.work.DefaultSynchro
+nizer.withLock(DefaultSynch
+ronizer.java:46)
+[        ] 	at org.gradle.i
+nternal.model.StateTransiti
+onController.tryTransition(
+StateTransitionController.j
+ava:177)
+[        ] 	at org.gradle.i
+nternal.build.DefaultBuildL
+ifecycleController.executeT
+asks(DefaultBuildLifecycleC
+ontroller.java:304)
+[        ] 	at org.gradle.i
+nternal.build.DefaultBuildW
+orkGraphController$DefaultB
+uildWorkGraph.runWork(Defau
+ltBuildWorkGraphController.
+java:220)
+[        ] 	at org.gradle.i
+nternal.work.DefaultWorkerL
+easeService.withLocks(Defau
+ltWorkerLeaseService.java:2
+63)
+[        ] 	at org.gradle.i
+nternal.work.DefaultWorkerL
+easeService.runAsWorkerThre
+ad(DefaultWorkerLeaseServic
+e.java:127)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController.doRun(Default
+BuildController.java:181)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController.access$000(De
+faultBuildController.java:5
+0)
+[        ] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController$BuildOpRunnab
+le.lambda$run$0(DefaultBuil
+dController.java:198)
+[        ] 	at org.gradle.i
+nternal.operations.CurrentB
+uildOperationRef.with(Curre
+ntBuildOperationRef.java:85
+)
+[   +1 ms] 	at org.gradle.c
+omposite.internal.DefaultBu
+ildController$BuildOpRunnab
+le.run(DefaultBuildControll
+er.java:198)
+[        ] 	at java.base/ja
+va.util.concurrent.Executor
+s$RunnableAdapter.call(Exec
+utors.java:539)
+[        ] 	at java.base/ja
+va.util.concurrent.FutureTa
+sk.run(FutureTask.java:264)
+[        ] 	at org.gradle.i
+nternal.concurrent.Executor
+Policy$CatchAndRecordFailur
+es.onExecute(ExecutorPolicy
+.java:64)
+[        ] 	at org.gradle.i
+nternal.concurrent.Abstract
+ManagedExecutor$1.run(Abstr
+actManagedExecutor.java:48)
+[        ] 	at java.base/ja
+va.util.concurrent.ThreadPo
+olExecutor.runWorker(Thread
+PoolExecutor.java:1136)
+[        ] 	at java.base/ja
+va.util.concurrent.ThreadPo
+olExecutor$Worker.run(Threa
+dPoolExecutor.java:635)
+[        ] 	at java.base/ja
+va.lang.Thread.run(Thread.j
+ava:840)
+[        ] BUILD FAILED in 
+28s
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] 6 actionable tasks: 2 executed, 4 up-to-date
+[        ] Watched directory hierarchies: [C:\flutter\packages\flutter_tools\gradle]
+[  +67 ms] Running Gradle task 'assembleRelease'... (completed in 28.5s)
+[  +27 ms] "flutter apk" took 29,170ms.
+[  +99 ms] Gradle task 
+assembleRelease failed 
+with exit code 1
+[        ] 
+           #0      
+throwToolExit (package:flut
+ter_tools/src/base/common.d
+art:34:3)
+           #1      AndroidG
+radleBuilder.buildGradleApp
+ (package:flutter_tools/src
+/android/gradle.dart:592:7)
+           <asynchronous 
+suspension>
+           #2      AndroidG
+radleBuilder.buildApk (pack
+age:flutter_tools/src/andro
+id/gradle.dart:234:5)
+           <asynchronous 
+suspension>
+           #3      
+BuildApkCommand.runCommand 
+(package:flutter_tools/src/
+commands/build_apk.dart:131
+:5)
+           <asynchronous 
+suspension>
+           #4      FlutterC
+ommand.run.<anonymous 
+closure> (package:flutter_t
+ools/src/runner/flutter_com
+mand.dart:1590:27)
+           <asynchronous 
+suspension>
+           #5      
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+           <asynchronous 
+suspension>
+           #6      
+CommandRunner.runCommand (p
+ackage:args/command_runner.
+dart:212:13)
+           <asynchronous 
+suspension>
+           #7      FlutterC
+ommandRunner.runCommand.<an
+onymous closure> (package:f
+lutter_tools/src/runner/flu
+tter_command_runner.dart:49
+6:9)
+           <asynchronous 
+suspension>
+           #8      
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+           <asynchronous 
+suspension>
+           #9      FlutterC
+ommandRunner.runCommand (pa
+ckage:flutter_tools/src/run
+ner/flutter_command_runner.
+dart:431:5)
+           <asynchronous 
+suspension>
+           #10     FlutterC
+ommandRunner.run.<anonymous
+ closure> (package:flutter_
+tools/src/runner/flutter_co
+mmand_runner.dart:307:33)
+           <asynchronous 
+suspension>
+           #11     
+run.<anonymous 
+closure>.<anonymous 
+closure> (package:flutter_t
+ools/runner.dart:104:11)
+           <asynchronous 
+suspension>
+           #12     
+AppContext.run.<anonymous 
+closure> (package:flutter_t
+ools/src/base/context.dart:
+154:19)
+           <asynchronous 
+suspension>
+           #13     main (pa
+ckage:flutter_tools/executa
+ble.dart:103:3)
+           <asynchronous 
+suspension>
+
+
+[        ] Running 1 shutdown hook
+[   +3 ms] Shutdown hooks complete
+[ +209 ms] exiting with code 1

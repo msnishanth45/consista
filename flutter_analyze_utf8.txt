@@ -1,0 +1,29 @@
+﻿Analyzing ConsistencyMobile...                                  
+
+warning - This default clause is covered by the previous cases - lib\providers\habit_provider.dart:104:5 - unreachable_switch_default
+   info - The private field _frequency could be 'final' - lib\ui\screens\add_habit_screen.dart:17:18 - prefer_final_fields
+   info - The private field _iconCodePoint could be 'final' - lib\ui\screens\add_habit_screen.dart:22:7 - prefer_final_fields
+warning - The value of the field '_iconCodePoint' isn't used - lib\ui\screens\add_habit_screen.dart:22:7 - unused_field
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\ui\screens\add_habit_screen.dart:156:49 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion - lib\ui\screens\add_habit_screen.dart:158:59 - deprecated_member_use
+warning - The value of the local variable 'habits' isn't used - lib\ui\screens\calendar_screen.dart:20:11 - unused_local_variable
+   info - 'scale' is deprecated and shouldn't be used. Use scaleByVector3, scaleByVector4, or scaleByDouble instead - lib\ui\screens\home_screen.dart:317:56 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\ui\screens\settings_screen.dart:65:13 - deprecated_member_use
+
+flutter : 9 issues found. 
+(ran in 8.1s)
+At line:1 char:1
++ flutter analyze > 
+flutter_analyze.txt 2>&1 ; 
+Get-Content flutter_anal 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (9 i  
+  ssues found. (ran in 8   
+ .1s):String) [], Remot    
+eException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 

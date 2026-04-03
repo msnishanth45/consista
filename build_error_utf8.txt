@@ -1,0 +1,85 @@
+﻿Running Gradle task 'assembleRelease'...                        
+flutter : lib/ui/screens/ca
+lendar_screen.dart:150:37: 
+Error: Can't find '}' to 
+match '{'.
+At line:1 char:1
++ flutter build apk > 
+build_error.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (lib  
+  /ui/screens/...' to ma   
+ tch '{'.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+      itemBuilder: 
+(context, index) {
+                           
+         ^
+lib/ui/screens/insights_scr
+een.dart:31:23: Error: Not 
+a constant expression.
+               child: 
+InsightsSkeleton(),
+                      
+^^^^^^^^^^^^^^^^
+lib/ui/screens/insights_scr
+een.dart:96:63: Error: A 
+value of type 'num' can't 
+be returned from a 
+function with return type 
+'int'.
+    double maxY = 
+patterns.values.fold(0, 
+(max, v) => v > max ? 
+v.toDouble() : max) + 2;
+                           
+                           
+        ^
+lib/services/backup_service
+.dart:83:26: Error: 
+Couldn't find constructor 
+'ListToCsvConverter'.
+      String csv = const Li
+stToCsvConverter().convert(
+rows);
+                         
+^^^^^^^^^^^^^^^^^^
+Target 
+kernel_snapshot_program 
+failed: Exception
+
+
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+Execution failed for task '
+:app:compileFlutterBuildRel
+ease'.
+> Process 'command 'C:\flut
+ter\bin\flutter.bat'' 
+finished with non-zero 
+exit value 1
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get more 
+log output.
+> Run with --scan to get 
+full insights.
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 20s
+Running Gradle task 'assembleRelease'...                           20.5s
+Gradle task 
+assembleRelease failed 
+with exit code 1

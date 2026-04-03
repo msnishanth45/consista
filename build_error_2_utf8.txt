@@ -1,0 +1,121 @@
+﻿Running Gradle task 'assembleRelease'...                        
+flutter : lib/ui/screens/ca
+lendar_screen.dart:128:25: 
+Error: Can't find ')' to 
+match '('.
+At line:1 char:1
++ flutter build apk > 
+build_error_2.txt 2>&1 ; 
+Get-Content build_error_ 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (lib  
+  /ui/screens/...' to ma   
+ tch '('.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+    return FutureBuilder(
+                        ^
+lib/ui/screens/calendar_scr
+een.dart:15:66: Error: 
+Can't find '}' to match 
+'{'.
+class _CalendarScreenState 
+extends ConsumerState<Calen
+darScreen> {
+                           
+                           
+           ^
+lib/ui/screens/calendar_scr
+een.dart:208:3: Error: 
+Expected ';' after this.
+  }
+  ^
+lib/ui/screens/calendar_scr
+een.dart:186:14: Error: 
+Local variable 
+'_showDayDetailsContext' 
+can't be referenced before 
+it is declared.
+             _showDayDetail
+sContext(currentDate, 
+completions, activeHabits);
+             
+^^^^^^^^^^^^^^^^^^^^^^
+lib/ui/screens/calendar_scr
+een.dart:210:8: Context: 
+This is the declaration of 
+the variable 
+'_showDayDetailsContext'.
+  void _showDayDetailsConte
+xt(DateTime date, int 
+completions, int active) {
+       
+^^^^^^^^^^^^^^^^^^^^^^
+lib/ui/screens/calendar_scr
+een.dart:186:14: Error: 
+The method 
+'_showDayDetailsContext' 
+isn't defined for the type 
+'_CalendarScreenState'.
+ - '_CalendarScreenState' 
+is from 'package:consistenc
+y/ui/screens/calendar_scree
+n.dart' ('lib/ui/screens/ca
+lendar_screen.dart').
+Try correcting the name to 
+the name of an existing 
+method, or defining a 
+method named 
+'_showDayDetailsContext'.
+             _showDayDetail
+sContext(currentDate, 
+completions, activeHabits);
+             
+^^^^^^^^^^^^^^^^^^^^^^
+lib/services/backup_service
+.dart:83:20: Error: Method 
+not found: 
+'ListToCsvConverter'.
+      String csv = ListToCs
+vConverter().convert(rows);
+                   
+^^^^^^^^^^^^^^^^^^
+Target 
+kernel_snapshot_program 
+failed: Exception
+
+
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+Execution failed for task '
+:app:compileFlutterBuildRel
+ease'.
+> Process 'command 'C:\flut
+ter\bin\flutter.bat'' 
+finished with non-zero 
+exit value 1
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get more 
+log output.
+> Run with --scan to get 
+full insights.
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 18s
+Running Gradle task 'assembleRelease'...                           18.3s
+Gradle task 
+assembleRelease failed 
+with exit code 1
